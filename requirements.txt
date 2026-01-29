@@ -1,0 +1,18 @@
+# SageMaker Review Classifier Dependencies
+# Pin versions for reproducibility in production
+
+# Core ML
+torch>=2.0.0,<3.0.0
+sentence-transformers>=2.2.0,<3.0.0
+transformers>=4.30.0,<5.0.0
+
+# Data processing
+numpy>=1.24.0,<2.0.0
+
+# AWS SageMaker
+sagemaker>=2.150.0
+boto3>=1.28.0
+
+# API utilities (optional, for extended functionality)
+# fastapi>=0.100.0
+# uvicorn>=0.23.0
